@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<head>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000000;
+        }
+
+        canvas {
+            display: block;
+            width: 100% !important;
+            height: 100% !important;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Import map MUST appear before module scripts -->
+    <script type="importmap">
+    {
+        "imports": {
+            "env": "./imgui-sys-v1-wrapper.js",
+            "imgui-sys-v1": "./imgui-sys-v1-wrapper.js"
+        }
+    }
+    </script>
+
+    <script type="module">
+        import init from "./wave_simulator.js";
+        import { memory } from "imgui-sys-v1";
+
+        await init({ memory });
+    </script>
+</body>
+</html>
