@@ -8,19 +8,24 @@
             height: 100%;
             overflow: hidden;
             background-color: #000000;
+            color: #ffffff;
+            font-size: xx-large;
+            text-align: center;
+            align-content: center;
         }
-
+        
         canvas {
             display: block;
             width: 100% !important;
             height: 100% !important;
+            position: absolute; top: 0px; left: 0px;
         }
     </style>
 
 </head>
 <body>
+    Loading WebAssembly, this may take a moment...<br>(or something crashed)
 
-    <!-- Import map MUST appear before module scripts -->
     <script type="importmap">
     {
         "imports": {
